@@ -1,1 +1,5 @@
-Welcome to the arangodb-net-core wiki!
+# Documentation
+
+## HowTo:
+
+* Use managed foreign keys
