@@ -57,6 +57,9 @@ Now we can Insert and Get the User Model.
     };
     
     UpdatedDocument u1 = await client.DB().InsertAsync(user);
+
+Now we can retrieve the users with the following: 
+
     List<User> users = await client.DB().GetAllAsync<User>();
     List<User> users = await client.DB().GetByExampleAsync<User>(new { userName = "andrew"});
     User u = client.DB().GetByKeyAsync<User>("23773");
